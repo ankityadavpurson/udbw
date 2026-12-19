@@ -298,7 +298,7 @@ export default function ResultsPanel({
             />
           </div>
           <div className="min-w-[10rem] flex-1">
-            <Input value={search.text} onChange={text => setSearch(all => ({ ...all, text }))} placeholder="Search loaded rows" aria-label="Search loaded rows" />
+            <Input clearable value={search.text} onChange={text => setSearch(all => ({ ...all, text }))} placeholder="Search loaded rows" aria-label="Search loaded rows" />
           </div>
           {needle && (
             <span className="whitespace-nowrap text-xs text-app-muted">

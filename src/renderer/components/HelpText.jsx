@@ -10,7 +10,7 @@ export default function HelpText({ text, language }) {
           const mode = i === 0 ? /^(\w+ mode)(.*)$/s.exec(part) : null;
           return mode ? (
             <span key={i}>
-              <strong className="font-semibold text-[#aa77fd]">{mode[1]}</strong>
+              <strong className="font-semibold text-[color:var(--xd-tok-keyword)]">{mode[1]}</strong>
               {mode[2]}
             </span>
           ) : (

@@ -10,15 +10,10 @@
     "node": ">=20"
   },
   "packageManager": "yarn@1.22.22",
-  "workspaces": [
-    "docs"
-  ],
   "scripts": {
     "start": "vite build && electron .",
     "dev": "node scripts/dev.mjs",
     "build:ui": "vite build",
-    "docs:dev": "yarn workspace udbw-docs dev",
-    "docs:build": "yarn workspace udbw-docs build",
     "test": "vitest run",
     "test:watch": "vitest",
     "test:e2e": "electron test/e2e/ui-smoke.cjs",
@@ -40,7 +35,7 @@
     "react": "^19",
     "react-dom": "^19",
     "ssh2": "^1.17.0",
-    "xedonium": "^1.14.0"
+    "xedonium": "^1.32.0"
   },
   "devDependencies": {
     "@eslint/js": "^9",

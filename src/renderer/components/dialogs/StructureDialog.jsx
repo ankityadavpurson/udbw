@@ -196,7 +196,7 @@ export default function StructureDialog({ open, onClose, object, onEdit }) {
             </ToggleButtonGroup>
             {view === 'columns' && columns.length > 8 && (
               <div className="w-56">
-                <Input value={filter} onChange={setFilter} placeholder="Filter columns" aria-label="Filter columns" />
+                <Input clearable value={filter} onChange={setFilter} placeholder="Filter columns" aria-label="Filter columns" />
               </div>
             )}
           </Flex>
