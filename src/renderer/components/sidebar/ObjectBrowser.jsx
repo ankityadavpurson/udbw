@@ -104,6 +104,7 @@ export default function ObjectBrowser({ active, isConnected, connecting, tree, s
       )}
       {!!objectTree?.objects?.length && (
         <Input
+          clearable
           value={objectSearch}
           onChange={setObjectSearch}
           placeholder="Search objects…"

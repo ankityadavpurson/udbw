@@ -40,7 +40,7 @@
     "react": "^19",
     "react-dom": "^19",
     "ssh2": "^1.17.0",
-    "xedonium": "^1.14.0"
+    "xedonium": "^1.32.0"
   },
   "devDependencies": {
     "@eslint/js": "^9",

@@ -47,7 +47,7 @@ export default function HistoryDialog({ open, onClose, history, snippets, draft,
         />
         <Flex gap={2} align="center">
           <div className="min-w-0 flex-1">
-            <Input value={search} onChange={setSearch} placeholder="Search…" aria-label="Search queries" startAdornment={<SearchIcon className="h-4 w-4" />} />
+            <Input clearable value={search} onChange={setSearch} placeholder="Search…" aria-label="Search queries" startAdornment={<SearchIcon className="h-4 w-4" />} />
           </div>
           {tab === 'history' && !!history.length && (
             <span className="compact-buttons">

@@ -1,4 +1,4 @@
-// The app mark, always in the brand purple.
+// The app mark, in the text colour of the theme.
 export default function Logo({ className = 'h-4 w-4' }) {
   return (
     <svg className={`shrink-0 text-app-text ${className}`} viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">

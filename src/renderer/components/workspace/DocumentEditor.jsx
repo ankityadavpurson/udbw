@@ -65,7 +65,7 @@ function KeyInput({ value, label, autoFocus, onCommit }) {
         if (e.key === 'Enter') e.currentTarget.blur();
         if (e.key === 'Escape') setDraft(value);
       }}
-      className={`${field} w-36 font-semibold text-[#c29eff]`}
+      className={`${field} w-36 font-semibold !text-app-soft`}
     />
   );
 }
@@ -105,7 +105,7 @@ function TreeNode({ name, path, value, original, depth, locked, inArray, ops }) 
             <span className="font-mono text-xs text-app-muted">[{name}]</span>
           ) : locked ? (
             <Tooltip text="The identifier cannot be changed" placement="top">
-              <span className="inline-flex items-center gap-1 font-mono text-xs font-semibold text-[#c29eff]">
+              <span className="inline-flex items-center gap-1 font-mono text-xs font-semibold text-app-soft">
                 {name} <LockIcon className="h-3 w-3 text-app-muted" />
               </span>
             </Tooltip>
@@ -190,7 +190,11 @@ function TreeNode({ name, path, value, original, depth, locked, inArray, ops }) 
             );
           })}
           <div style={{ paddingLeft: (depth + 1) * 18 + 8 + 24 }} className="py-1">
-            <button type="button" onClick={() => ops.add(path)} className="inline-flex items-center gap-1 text-xs text-[#aa77fd] hover:underline [&>svg]:h-3 [&>svg]:w-3">
+            <button
+              type="button"
+              onClick={() => ops.add(path)}
+              className="inline-flex items-center gap-1 text-xs text-[color:var(--xd-tok-keyword)] hover:underline [&>svg]:h-3 [&>svg]:w-3"
+            >
               <PlusIcon /> Add {kind === 'array' ? 'item' : 'field'}
             </button>
           </div>
@@ -293,7 +297,11 @@ export default function DocumentEditor({ text, onChange, original = null, idKey 
             />
           ))}
           <div className="px-3 py-1.5">
-            <button type="button" onClick={() => ops.add([])} className="inline-flex items-center gap-1 text-xs text-[#aa77fd] hover:underline [&>svg]:h-3 [&>svg]:w-3">
+            <button
+              type="button"
+              onClick={() => ops.add([])}
+              className="inline-flex items-center gap-1 text-xs text-[color:var(--xd-tok-keyword)] hover:underline [&>svg]:h-3 [&>svg]:w-3"
+            >
               <PlusIcon /> Add field
             </button>
           </div>

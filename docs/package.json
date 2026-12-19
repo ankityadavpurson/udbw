@@ -12,7 +12,7 @@
     "react": "^19",
     "react-dom": "^19",
     "react-router-dom": "^7",
-    "xedonium": "^1.14.0"
+    "xedonium": "^1.32.0"
   },
   "devDependencies": {
     "@vitejs/plugin-react": "^5",

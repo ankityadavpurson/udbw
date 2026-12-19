@@ -5746,10 +5746,10 @@ wrappy@1:
   resolved "https://registry.yarnpkg.com/wrappy/-/wrappy-1.0.2.tgz#b5243d8f3ec1aa35f1364605bc0d1036e30ab69f"
   integrity sha512-l4Sp/DRseor9wL6EvV2+TuQn63dMkPjZ/sp9XkghTEbV9KlPS1xUsZ3u7/IQO4wxtcFB4bgpQPRcR3QCvezPcQ==
 
-xedonium@^1.14.0:
-  version "1.14.0"
-  resolved "https://registry.yarnpkg.com/xedonium/-/xedonium-1.14.0.tgz#7e7d34bb7d242a675edfa4501784b27b97f7c66c"
-  integrity sha512-6Eg7k2894t0Elb3V4mNxnkJuZC8mBA4snc8ni1tmaKp1zQvNyXQPENQe2jfT+R1EmEoXU2bVr0mX9Zu0N65MlQ==
+xedonium@^1.32.0:
+  version "1.32.0"
+  resolved "https://registry.yarnpkg.com/xedonium/-/xedonium-1.32.0.tgz#62c0f432cea55149d5ffad9bca1d9cf05cf828ed"
+  integrity sha512-iM8eHC+GPrjPvukGzAhGV06ADffQaqGrgTYAP4ymUvFEUBFIwnQ6crL5JVaKBh1K+fHxSEr4re2qExRl+wJGQw==
 
 xml-naming@^0.3.0:
   version "0.3.0"
